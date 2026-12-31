@@ -26,3 +26,11 @@ export interface Category {
   id: string;
   name: string;
 }
+
+// Dữ liệu ScanIsbnScreen (TV4) trả về để tự điền vào form
+export interface ScannedBook {
+  title?: string;
+  author?: string;
+  coverUrl?: string;
+  totalPages?: number;
+}

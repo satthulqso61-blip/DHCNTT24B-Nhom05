@@ -9,11 +9,12 @@ import LoansScreen from '../screens/LoansScreen';
 import ScanIsbnScreen from '../screens/ScanIsbnScreen';
 import StatsScreen from '../screens/StatsScreen';
 import { theme } from '../theme/theme';
+import type { ScannedBook } from '../types/book';
 
 export type RootStackParamList = {
   MainTabs: undefined;
   BookDetailScreen: { bookId: string };
-  BookFormScreen: { bookId?: string } | undefined;
+  BookFormScreen: { bookId?: string; scanned?: ScannedBook } | undefined;
   ScanIsbnScreen: undefined;
 };
 
